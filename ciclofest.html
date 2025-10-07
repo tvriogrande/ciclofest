@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nota de Serviço — TV Rio Grande</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e293b;
+      --secondary: #64748b;
+      --accent: #eab308;
+      --background: #fdfdfd;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--background);
+      color: var(--primary);
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .nota {
+      background: var(--card-bg);
+      width: 100%;
+      max-width: 700px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+      padding: 40px;
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      color: var(--secondary);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    ul {
+      list-style: none;
+      line-height: 1.8;
+      color: var(--secondary);
+      font-size: 15px;
+    }
+
+    ul li::before {
+      content: '•';
+      color: var(--accent);
+      margin-right: 8px;
+    }
+
+    .valor {
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .valor strong {
+      font-size: 24px;
+      color: var(--primary);
+    }
+
+    .valor small {
+      display: block;
+      color: var(--secondary);
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    a.btn:hover {
+      background: #d4a307;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(234, 179, 8, 0.25);
+    }
+
+    .note {
+      font-size: 13px;
+      color: var(--secondary);
+      margin-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 20px; }
+      .nota { padding: 25px; }
+      header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nota">
+    <header>
+      <h1>NOTA DE SERVIÇO</h1>
+      <p>TV Rio Grande — Produção audiovisual profissional</p>
+    </header>
+
+    <section>
+      <h2>Descrição dos serviços realizados:</h2>
+      <ul>
+        <li>Captação de imagens aéreas com drone DJI Mini 4 Pro</li>
+        <li>Gravações com câmera Nikon D5600</li>
+        <li>Vídeos produzidos: Entrada, Saída e Cachoeira</li>
+        <li>Entrega de material bruto e editado</li>
+      </ul>
+    </section>
+
+    <section class="valor">
+      <p><strong>R$ 250,00</strong></p>
+      <small>(duzentos e cinquenta reais)</small>
+    </section>
+
+    <footer>
+      <a href="#" class="btn" id="linkArquivos" onclick="return false">ACESSAR ARQUIVOS</a>
+      <p class="note">O link será adicionado após o upload dos arquivos.</p>
+    </footer>
+  </div>
+</body>
+</html>
